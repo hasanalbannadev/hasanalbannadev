@@ -21,8 +21,6 @@
   <img src="https://img.shields.io/github/followers/hasanalbannadev?style=flat-square&logo=github&color=0969da" alt="Followers">
 </p>
 
----
-
 ## Professional Profile
 
 I am a passionate **Flutter Developer** who builds modern, fast and responsive mobile and web applications. I focus on clean architecture, state management and robust backend / cloud integrations, and I also work as a **Lab Instructor at Uttara University**.
@@ -31,20 +29,18 @@ I am a passionate **Flutter Developer** who builds modern, fast and responsive m
 - **Core strength:** state management (Riverpod, BLoC), well-structured project files and easy-to-read code.
 - **Teaching:** conducting lab classes, helping students with their projects and program issues, and handling software and network troubleshooting.
 
----
-
 ## Skills and Tools
 
-| | |
-| --- | --- |
-| **Languages** | Dart, Python, JavaScript |
-| **Mobile** | Flutter, Flutter Web, Google Maps |
-| **State Management** | Riverpod, BLoC, Provider |
-| **Backend & DB** | Firebase, Supabase, FastAPI, REST API, PostgreSQL, sqflite, Hive |
-| **Web** | Next.js, Domain & Hosting, Cloudflare |
-| **DevOps & Cloud** | Docker, CI/CD, PM2, Oracle Cloud, n8n, Git & GitHub |
-| **Networking** | CCNA, CCNP, CompTIA+, MTCNA, MTCRE |
-| **AI** | Fluent with Claude / AI-based coding |
+<table>
+  <tr><td><b>Languages</b></td><td>Dart, Python, JavaScript</td></tr>
+  <tr><td><b>Mobile</b></td><td>Flutter, Flutter Web, Google Maps</td></tr>
+  <tr><td><b>State Management</b></td><td>Riverpod, BLoC, Provider</td></tr>
+  <tr><td><b>Backend &amp; DB</b></td><td>Firebase, Supabase, FastAPI, REST API, PostgreSQL, sqflite, Hive</td></tr>
+  <tr><td><b>Web</b></td><td>Next.js, Domain &amp; Hosting, Cloudflare</td></tr>
+  <tr><td><b>DevOps &amp; Cloud</b></td><td>Docker, CI/CD, PM2, Oracle Cloud, n8n, Git &amp; GitHub</td></tr>
+  <tr><td><b>Networking</b></td><td>CCNA, CCNP, CompTIA+, MTCNA, MTCRE</td></tr>
+  <tr><td><b>AI</b></td><td>Fluent with Claude / AI-based coding</td></tr>
+</table>
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
@@ -57,43 +53,32 @@ I am a passionate **Flutter Developer** who builds modern, fast and responsive m
   <img src="https://img.shields.io/badge/CCNA-0175C2?style=flat-square&logo=cisco&logoColor=white" alt="CCNA">
 </p>
 
----
-
 ## Featured Projects
 
-| Project | Tech | Description |
-| --- | --- | --- |
-| [**task_manager_app**](https://github.com/hasanalbannadev/task_manager_app) | Flutter, Dart, Firebase | Task manager with login, status dashboards and full CRUD operations. |
-| [**chakri_info**](https://github.com/hasanalbannadev/chakri_info) | Flutter, Dart, Firebase | Bangla job circular app with category-wise listings and preparation tools. |
-| [**calorie_tracker**](https://github.com/hasanalbannadev/calorie_tracker) | Flutter, Dart, Riverpod | Tracks daily calorie intake, nutrition and health goals. |
-| [**holy_quran**](https://github.com/hasanalbannadev/holy_quran) | Flutter, Dart | Quran reading app. |
-| [**visitors_hadir**](https://github.com/hasanalbannadev/visitors_hadir) | Flutter, Dart | Visitor guide and rental car app. |
-| [**mirror**](https://github.com/hasanalbannadev/mirror) | Flutter, Dart | Mirror app. |
-
----
+<table>
+  <tr><th align="left">Project</th><th align="left">Tech</th><th align="left">Description</th></tr>
+  <tr><td><a href="https://github.com/hasanalbannadev/task_manager_app"><b>task_manager_app</b></a></td><td>Flutter, Dart, Firebase</td><td>Task manager with login, status dashboards and full CRUD operations.</td></tr>
+  <tr><td><a href="https://github.com/hasanalbannadev/chakri_info"><b>chakri_info</b></a></td><td>Flutter, Dart, Firebase</td><td>Bangla job circular app with category-wise listings and preparation tools.</td></tr>
+  <tr><td><a href="https://github.com/hasanalbannadev/calorie_tracker"><b>calorie_tracker</b></a></td><td>Flutter, Dart, Riverpod</td><td>Tracks daily calorie intake, nutrition and health goals.</td></tr>
+  <tr><td><a href="https://github.com/hasanalbannadev/holy_quran"><b>holy_quran</b></a></td><td>Flutter, Dart</td><td>Quran reading app.</td></tr>
+  <tr><td><a href="https://github.com/hasanalbannadev/visitors_hadir"><b>visitors_hadir</b></a></td><td>Flutter, Dart</td><td>Visitor guide and rental car app.</td></tr>
+  <tr><td><a href="https://github.com/hasanalbannadev/mirror"><b>mirror</b></a></td><td>Flutter, Dart</td><td>Mirror app.</td></tr>
+</table>
 
 ## Professional Experience
 
-**Lab Instructor (Computer Lab)** | *Uttara University (Office of IT)* | Dec 2025 – Present
-
-- Conduct lab classes as an instructor and demonstrator.
-- Guide students with their projects and program issues.
-- Manage lab operations, IT assets, and software and network troubleshooting.
-
----
+> **Lab Instructor (Computer Lab)**
+> Uttara University (Office of IT) · Dec 2025 – Present
+>
+> - Conduct lab classes as an instructor and demonstrator.
+> - Guide students with their projects and program issues.
+> - Manage lab operations, IT assets, and software and network troubleshooting.
 
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hasanalbannadev&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasanalbannadev&layout=compact&theme=default&hide_border=true" alt="Top languages">
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=hasanalbannadev&theme=dark&hide_border=true" alt="GitHub streak">
 </p>
-
----
 
 ## Contact
 
