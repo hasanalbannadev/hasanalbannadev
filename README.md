@@ -6,7 +6,6 @@
   <a href="#professional-profile">About</a> ·
   <a href="#skills-and-tools">Skills</a> ·
   <a href="#featured-projects">Projects</a> ·
-  <a href="#professional-experience">Experience</a> ·
   <a href="#contact">Contact</a>
 </p>
 
@@ -50,6 +49,7 @@ I am a **Flutter Developer** building Android apps with Dart, state management, 
   <img src="https://img.shields.io/badge/Supabase-0175C2?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
   <img src="https://img.shields.io/badge/REST%20API-0175C2?style=flat-square&logo=postman&logoColor=white" alt="REST API">
   <img src="https://img.shields.io/badge/Git-0175C2?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/AI--Assisted-Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="AI-assisted development with Claude">
 </p>
 
 ## Featured Projects
@@ -119,30 +119,6 @@ I am a **Flutter Developer** building Android apps with Dart, state management, 
 </td>
 </tr>
 </table>
-
-## Professional Experience
-
-> **Lab Instructor (Computer Lab)**
-> Uttara University (Office of IT) · Dec 2025 – Present
->
-> - Conduct lab classes as an instructor and demonstrator.
-> - Guide students with their projects and program issues.
-> - Manage lab operations, IT assets, and software and network troubleshooting.
-
-<br>
-
-> **Officer (ICT)**
-> Star Line Specialised Hospital · Nov 2024 – Nov 2025
-
-<br>
-
-> **Assistant Network Engineer (POP In-charge)**
-> Amber IT Ltd · Apr 2022 – Oct 2024
-
-## Education
-
-- **Diploma in Engineering (CSE)**, Feni Computer Institute · 2022
-- **Dakhil (General)**, Korpai Kakirchar Islamia Fazil Madrasah · 2017
 
 ## GitHub Stats
 
